@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-12-01T12:04:29.004090+00:00",
+  "generated_at": "2026-12-02T11:11:53.488667+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
-  "updates_7d": [],
-  "updates_today": [],
-  "latest_date": "",
-  "count_7d": 0,
-  "count_today": 0,
+  "updates_7d": [
+    {
+      "date": "2026-12-01",
+      "title": "NRC issues licence for first commercial laser enrichment plant",
+      "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
+    }
+  ],
+  "updates_today": [
+    {
+      "date": "2026-12-01",
+      "title": "NRC issues licence for first commercial laser enrichment plant",
+      "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
+    }
+  ],
+  "latest_date": "2026-12-01",
+  "count_7d": 1,
+  "count_today": 1,
   "has_error": false,
   "error": null,
-  "warning": "本周暂无 HN / Reddit r/nuclear 更新"
+  "warning": null
 }
