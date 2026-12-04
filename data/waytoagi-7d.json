@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-04T08:30:13.167501+00:00",
+  "generated_at": "2026-12-04T17:22:11.209786+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
+    {
+      "date": "2026-12-04",
+      "title": "Are nuclear power plants too expensive to build?",
+      "url": "https://climate.mit.edu/ask-mit/are-nuclear-power-plants-too-expensive-build"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "KHNP aims to cut SMR construction time with composite structure",
+      "url": "https://world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "France promotes three new small nuclear reactor projects",
+      "url": "https://deultimominuto.com/en/world/france-promotes-three-new-small-nuclear-reactor-projects-to-strengthen-its-energy-sector/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Twice-recycled fuel loaded into BN-800 fast neutron reactor",
+      "url": "https://www.world-nuclear-news.org/articles/twice-recycled-fuel-loaded-into-bn-800-fast-neutron-reactor"
+    },
     {
       "date": "2026-12-02",
       "title": "Macron to announce 8 more nuclear reactors \"within days\"",
@@ -16,14 +36,29 @@
   ],
   "updates_today": [
     {
-      "date": "2026-12-02",
-      "title": "Macron to announce 8 more nuclear reactors \"within days\"",
-      "url": "https://www.montelnews.com/news/macron-to-announce-8-more-nuclear-reactors-within-days/3274213"
+      "date": "2026-12-04",
+      "title": "Are nuclear power plants too expensive to build?",
+      "url": "https://climate.mit.edu/ask-mit/are-nuclear-power-plants-too-expensive-build"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "KHNP aims to cut SMR construction time with composite structure",
+      "url": "https://world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "France promotes three new small nuclear reactor projects",
+      "url": "https://deultimominuto.com/en/world/france-promotes-three-new-small-nuclear-reactor-projects-to-strengthen-its-energy-sector/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Twice-recycled fuel loaded into BN-800 fast neutron reactor",
+      "url": "https://www.world-nuclear-news.org/articles/twice-recycled-fuel-loaded-into-bn-800-fast-neutron-reactor"
     }
   ],
-  "latest_date": "2026-12-02",
-  "count_7d": 2,
-  "count_today": 1,
+  "latest_date": "2026-12-04",
+  "count_7d": 6,
+  "count_today": 4,
   "has_error": false,
   "error": null,
   "warning": null
