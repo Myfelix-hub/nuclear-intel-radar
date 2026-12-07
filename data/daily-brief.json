@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-07T03:13:32.706495+00:00",
+  "generated_at": "2026-12-07T14:03:54.743887+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
     {
+      "story_id": "story-d43557485ae5cb66",
+      "title": "NRC Licenses Global Laser Enrichment’s Uranium Enrichment Plant in Kentucky",
+      "representative_url": "https://neutronbytes.com/2026/12/04/nrc-licenses-glcs-uranium-enrichment-plant/",
+      "first_published_at": "2026-12-04T21:07:02+00:00",
+      "sources": [
+        "nucleartownhall",
+        "neutronbytes"
+      ],
+      "duplicate_count": 2,
+      "nuclear_score": 0.9,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "policy",
+      "score": 6.095329850015804
+    },
+    {
       "story_id": "story-a494da712fad18b5",
       "title": "NRC and Nuclear Companies Agree to Settle Lawsuit Over Small Reactor Licensing Fees",
       "representative_url": "https://news.bloomberglaw.com/environment-and-energy/nuclear-companies-nrc-agree-to-settle-biden-era-licensing-case",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -19,10 +35,10 @@
       "score": 3.6
     },
     {
-      "story_id": "story-f568072342d90e9d",
-      "title": "IAEA and Copenhagen Atomics Sign Agreement on Molten Salt Reactor Research",
-      "representative_url": "https://www.iaea.org/newscenter/news/new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molten-salt-reactor-technology",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "story_id": "story-53ce5a252bb85729",
+      "title": "TerraPower’s Novel Reactor Is a Big Test for the Nuclear Revival",
+      "representative_url": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -30,44 +46,14 @@
       "nuclear_score": 0.9,
       "source_tier": "aggregator",
       "source_tier_rank": 3,
-      "primary_section": "tech",
-      "score": 3.6
-    },
-    {
-      "story_id": "story-903db4d2bcaee14e",
-      "title": "France promotes three new small nuclear reactor projects",
-      "representative_url": "https://deultimominuto.com/en/world/france-promotes-three-new-small-nuclear-reactor-projects-to-strengthen-its-energy-sector/",
-      "first_published_at": "2026-12-04T13:15:02+00:00",
-      "sources": [
-        "hn_nuclear"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
-      "source_tier": "community",
-      "source_tier_rank": 5,
       "primary_section": "community",
-      "score": 3.5999999999999996
-    },
-    {
-      "story_id": "story-364bd136cb58d653",
-      "title": "U.S. Department of Energy Approves Final Safety Analysis for Oklo's Groves Isotope Test Reactor…",
-      "representative_url": "https://oklo.com/newsroom/u-s-department-of-energy-approves-final-safety-analysis-for-oklos-groves-isotope-test-reactor-ad",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 1.0,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "tech",
-      "score": 3.0
+      "score": 3.6
     },
     {
       "story_id": "story-7359c445447da41c",
       "title": "UK Backs Centrica and X-energy’s Advanced Nuclear Reactors",
       "representative_url": "https://www.bloomberg.com/news/articles/2026-12-03/uk-backs-centrica-x-energy-advanced-nuclear-reactors",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -82,7 +68,7 @@
       "story_id": "story-124611c612526b87",
       "title": "UK Backs Centrica and X-energy’s Plan for 12 Advanced Reactors at Hartlepool",
       "representative_url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -94,10 +80,25 @@
       "score": 2.8
     },
     {
+      "story_id": "story-4ae2de557bf11819",
+      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
+      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
+      "sources": [
+        "oklo"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "fuel",
+      "score": 2.7
+    },
+    {
       "story_id": "story-4eb0bc894c8c487d",
       "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
       "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "oklo"
       ],
@@ -112,7 +113,7 @@
       "story_id": "story-e8d9b69bff65b6d5",
       "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
       "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "kairos"
       ],
@@ -127,7 +128,7 @@
       "story_id": "story-683c02d9e8a3afb3",
       "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
       "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "kairos"
       ],
@@ -142,7 +143,7 @@
       "story_id": "story-4cac66c6fef215a4",
       "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
       "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
-      "first_published_at": "2026-12-07T03:13:32.706495+00:00",
+      "first_published_at": "2026-12-07T14:03:54.743887+00:00",
       "sources": [
         "kairos"
       ],
