@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:43:57.043303+00:00",
+  "generated_at": "2026-12-08T15:20:43.732031+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -27,11 +27,6 @@
       "date": "2026-12-02",
       "title": "Macron to announce 8 more nuclear reactors \"within days\"",
       "url": "https://www.montelnews.com/news/macron-to-announce-8-more-nuclear-reactors-within-days/3274213"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "NRC issues licence for first commercial laser enrichment plant",
-      "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
     }
   ],
   "updates_today": [
@@ -57,7 +52,7 @@
     }
   ],
   "latest_date": "2026-12-04",
-  "count_7d": 6,
+  "count_7d": 5,
   "count_today": 4,
   "has_error": false,
   "error": null,
