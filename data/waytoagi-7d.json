@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:30:38.268363+00:00",
+  "generated_at": "2026-12-10T04:58:56.740572+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -22,11 +22,6 @@
       "date": "2026-12-04",
       "title": "Twice-recycled fuel loaded into BN-800 fast neutron reactor",
       "url": "https://www.world-nuclear-news.org/articles/twice-recycled-fuel-loaded-into-bn-800-fast-neutron-reactor"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Macron to announce 8 more nuclear reactors \"within days\"",
-      "url": "https://www.montelnews.com/news/macron-to-announce-8-more-nuclear-reactors-within-days/3274213"
     }
   ],
   "updates_today": [
@@ -37,7 +32,7 @@
     }
   ],
   "latest_date": "2026-12-08",
-  "count_7d": 5,
+  "count_7d": 4,
   "count_today": 1,
   "has_error": false,
   "error": null,

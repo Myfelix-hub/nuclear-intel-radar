@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:30:38.268363+00:00",
+  "generated_at": "2026-12-10T04:58:56.740572+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
@@ -18,6 +18,21 @@
       "source_tier_rank": 2,
       "primary_section": "fuel",
       "score": 4.571497387511853
+    },
+    {
+      "story_id": "story-4f1c6bd8452c5465",
+      "title": "From Theoretical to Physical: SMR Nuclear Startup Applied Atomics Setting HQ in New Orleans",
+      "representative_url": "https://www.powermag.com/from-theoretical-to-physical-smr-nuclear-startup-applied-atomics-setting-hq-in-new-orleans/",
+      "first_published_at": "2026-12-09T14:57:32+00:00",
+      "sources": [
+        "powermag"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "general_media",
+      "source_tier_rank": 4,
+      "primary_section": "newbuild",
+      "score": 4.5
     },
     {
       "story_id": "story-37ae348e05504a76",
@@ -39,7 +54,7 @@
       "story_id": "story-14b4b17cebfb7686",
       "title": "NRC Licenses Global Laser Enrichment’s Uranium Enrichment Plant in Kentucky",
       "representative_url": "https://neutronbytes.com/2026/12/04/nrc-licenses-glcs-uranium-enrichment-plant/",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -54,7 +69,7 @@
       "story_id": "story-a494da712fad18b5",
       "title": "NRC and Nuclear Companies Agree to Settle Lawsuit Over Small Reactor Licensing Fees",
       "representative_url": "https://news.bloomberglaw.com/environment-and-energy/nuclear-companies-nrc-agree-to-settle-biden-era-licensing-case",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -69,7 +84,7 @@
       "story_id": "story-096ef72e0727a346",
       "title": "Dutch Research Reactor to Test Materials for Kairos Power and Fuel for NANO Nuclear",
       "representative_url": "https://world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -84,7 +99,7 @@
       "story_id": "story-53ce5a252bb85729",
       "title": "TerraPower’s Novel Reactor Is a Big Test for the Nuclear Revival",
       "representative_url": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -99,7 +114,7 @@
       "story_id": "story-772a129c40538c5a",
       "title": "Marsh Targets Small Modular Reactors With $300 Million in Nuclear Property Insurance Capacity",
       "representative_url": "https://www.theinsurer.com/ti/news/exclusive-marsh-targets-small-modular-reactors-with-300-million-nuclear-property-2026-12-08/",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -114,7 +129,7 @@
       "story_id": "story-f6762812bdba8be0",
       "title": "Dow’s Texas Reactor Project Could Spur Other Industrial Energy Users to Consider Nuclear Power",
       "representative_url": "https://www.nucnet.org/news/success-of-x-energy-seadrift-project-could-spur-more-major-energy-users-to-consider-advanced-nuclear-12-2-2026",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -129,7 +144,7 @@
       "story_id": "story-4eb0bc894c8c487d",
       "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
       "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
+      "first_published_at": "2026-12-10T04:58:56.740572+00:00",
       "sources": [
         "oklo"
       ],
@@ -138,21 +153,6 @@
       "source_tier": "industry",
       "source_tier_rank": 2,
       "primary_section": "hot",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-e8d9b69bff65b6d5",
-      "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
-      "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-09T13:30:38.268363+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "tech",
       "score": 2.7
     }
   ]
