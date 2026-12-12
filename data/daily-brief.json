@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:01:57.870796+00:00",
+  "generated_at": "2026-12-12T19:59:20.150284+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
@@ -51,26 +51,10 @@
       "score": 4.063553233343868
     },
     {
-      "story_id": "story-600c7d392730bca7",
-      "title": "ELLIOT MARSH, NEUTRON BYTES: Small Reactors Rewrite the Nuclear Job Description",
-      "representative_url": "https://neutronbytes.com/2026/12/09/small-reactors-rewrite-the-nuclear-job-description/",
-      "first_published_at": "2026-12-09T11:00:00+00:00",
-      "sources": [
-        "nucleartownhall",
-        "neutronbytes"
-      ],
-      "duplicate_count": 2,
-      "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 4.063553233343868
-    },
-    {
       "story_id": "story-772a129c40538c5a",
       "title": "Marsh Targets Small Modular Reactors With $300 Million in Nuclear Property Insurance Capacity",
       "representative_url": "https://www.theinsurer.com/ti/news/exclusive-marsh-targets-small-modular-reactors-with-300-million-nuclear-property-2026-12-08/",
-      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -85,7 +69,7 @@
       "story_id": "story-f6762812bdba8be0",
       "title": "Dow’s Texas Reactor Project Could Spur Other Industrial Energy Users to Consider Nuclear Power",
       "representative_url": "https://www.nucnet.org/news/success-of-x-energy-seadrift-project-could-spur-more-major-energy-users-to-consider-advanced-nuclear-12-2-2026",
-      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -100,7 +84,7 @@
       "story_id": "story-4ae2de557bf11819",
       "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
       "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
       "sources": [
         "oklo"
       ],
@@ -115,7 +99,7 @@
       "story_id": "story-4eb0bc894c8c487d",
       "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
       "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
       "sources": [
         "oklo"
       ],
@@ -130,7 +114,7 @@
       "story_id": "story-e8d9b69bff65b6d5",
       "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
       "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
       "sources": [
         "kairos"
       ],
@@ -145,7 +129,22 @@
       "story_id": "story-683c02d9e8a3afb3",
       "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
       "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
+      "sources": [
+        "kairos"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "safety",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-4cac66c6fef215a4",
+      "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
+      "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
+      "first_published_at": "2026-12-12T19:59:20.150284+00:00",
       "sources": [
         "kairos"
       ],
