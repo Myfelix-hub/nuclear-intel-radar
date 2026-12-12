@@ -4,7 +4,7 @@
       "site_id": "neutronbytes",
       "site_name": "Neutron Bytes",
       "ok": true,
-      "item_count": 3,
+      "item_count": 5,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -14,6 +14,15 @@
       "site_name": "POWER Magazine",
       "ok": true,
       "item_count": 10,
+      "duration_ms": 0,
+      "error": null,
+      "warning": null
+    },
+    {
+      "site_id": "arxiv_nuclth",
+      "site_name": "arXiv nucl-th",
+      "ok": true,
+      "item_count": 20,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -37,15 +46,6 @@
       "warning": null
     },
     {
-      "site_id": "arxiv_nuclth",
-      "site_name": "arXiv nucl-th",
-      "ok": true,
-      "item_count": 20,
-      "duration_ms": 0,
-      "error": null,
-      "warning": null
-    },
-    {
       "site_id": "ans_newswire",
       "site_name": "ANS Newswire",
       "ok": true,
@@ -55,13 +55,13 @@
       "warning": null
     },
     {
-      "site_id": "doe_ne",
-      "site_name": "US DOE Nuclear Energy",
+      "site_id": "iaea_news",
+      "site_name": "IAEA News",
       "ok": true,
-      "item_count": 0,
+      "item_count": 20,
       "duration_ms": 0,
       "error": null,
-      "warning": "fetched ok but 0 items (silent zero — feed empty, all entries filtered, or no XML body parsed)"
+      "warning": null
     },
     {
       "site_id": "wechat_cnnp",
@@ -145,22 +145,13 @@
       "warning": "fetched ok but 0 items (silent zero — feed empty, all entries filtered, or no XML body parsed)"
     },
     {
-      "site_id": "iaea_news",
-      "site_name": "IAEA News",
+      "site_id": "doe_ne",
+      "site_name": "US DOE Nuclear Energy",
       "ok": true,
-      "item_count": 20,
+      "item_count": 0,
       "duration_ms": 0,
       "error": null,
-      "warning": null
-    },
-    {
-      "site_id": "iter_org",
-      "site_name": "ITER",
-      "ok": true,
-      "item_count": 2,
-      "duration_ms": 0,
-      "error": null,
-      "warning": null
+      "warning": "fetched ok but 0 items (silent zero — feed empty, all entries filtered, or no XML body parsed)"
     },
     {
       "site_id": "edf_nuclear",
@@ -172,10 +163,19 @@
       "warning": null
     },
     {
+      "site_id": "iter_org",
+      "site_name": "ITER",
+      "ok": true,
+      "item_count": 1,
+      "duration_ms": 0,
+      "error": null,
+      "warning": null
+    },
+    {
       "site_id": "nucnet",
       "site_name": "NucNet",
       "ok": true,
-      "item_count": 14,
+      "item_count": 13,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -211,7 +211,7 @@
       "site_id": "nucleartownhall",
       "site_name": "Nuclear Town Hall",
       "ok": true,
-      "item_count": 146,
+      "item_count": 145,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -220,7 +220,7 @@
       "site_id": "nei_magazine",
       "site_name": "Nuclear Eng. Int'l",
       "ok": true,
-      "item_count": 42,
+      "item_count": 43,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -292,8 +292,8 @@
       "site_id": "hn_nuclear",
       "site_name": "HN Nuclear",
       "ok": true,
-      "item_count": 5,
-      "duration_ms": 3131,
+      "item_count": 2,
+      "duration_ms": 3324,
       "error": null,
       "warning": null
     },
@@ -302,7 +302,7 @@
       "site_name": "Reddit Nuclear",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5103,
+      "duration_ms": 5099,
       "error": "reddit_nuclear: both subreddits failed — r/nuclear: RuntimeError: HTTP 404 | r/nuclearpower: RetryError: HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/nuclear",
       "warning": null
     }
@@ -332,13 +332,13 @@
       "site_name": "Reddit Nuclear",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5103,
+      "duration_ms": 5099,
       "error": "reddit_nuclear: both subreddits failed — r/nuclear: RuntimeError: HTTP 404 | r/nuclearpower: RetryError: HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/nuclear",
       "warning": null
     }
   ],
-  "fetched_raw_items": 373,
-  "items_before_topic_filter": 373,
+  "fetched_raw_items": 370,
+  "items_before_topic_filter": 370,
   "rss_opml": {},
   "agentmail": {},
   "x_api": {},

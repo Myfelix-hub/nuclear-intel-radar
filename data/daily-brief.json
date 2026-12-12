@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:49:55.304338+00:00",
+  "generated_at": "2026-12-12T04:01:57.870796+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
@@ -19,20 +19,20 @@
       "score": 5.25
     },
     {
-      "story_id": "story-ba9ed59838438b1b",
-      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
-      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-08T13:12:25+00:00",
+      "story_id": "story-0003748eb03f3dd9",
+      "title": "Xcel Seeks 20 More Years for Both Reactors at Minnesota’s Prairie Island Nuclear Plant",
+      "representative_url": "https://www.ans.org/news/2026-12-10/article-8653/nrc-receives-slr-application-for-minnesotas-prairie-island/",
+      "first_published_at": "2026-12-10T18:18:41+00:00",
       "sources": [
-        "oklo",
-        "nucnet"
+        "nucleartownhall",
+        "ans_newswire"
       ],
       "duplicate_count": 2,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "fuel",
-      "score": 4.571497387511853
+      "nuclear_score": 0.6,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 4.063553233343868
     },
     {
       "story_id": "story-9345226911aa56d5",
@@ -67,71 +67,10 @@
       "score": 4.063553233343868
     },
     {
-      "story_id": "story-37ae348e05504a76",
-      "title": "MEIRZHAN YUSSUPOV, POWER: Securing Uranium Supply to Support Future Nuclear Power",
-      "representative_url": "https://www.powermag.com/securing-uranium-supply-to-support-future-nuclear-power/",
-      "first_published_at": "2026-12-08T22:43:50+00:00",
-      "sources": [
-        "nucleartownhall",
-        "powermag"
-      ],
-      "duplicate_count": 2,
-      "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "fuel",
-      "score": 4.063553233343868
-    },
-    {
-      "story_id": "story-14b4b17cebfb7686",
-      "title": "NRC Licenses Global Laser Enrichment’s Uranium Enrichment Plant in Kentucky",
-      "representative_url": "https://neutronbytes.com/2026/12/04/nrc-licenses-glcs-uranium-enrichment-plant/",
-      "first_published_at": "2026-12-11T10:49:55.304338+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "policy",
-      "score": 3.6
-    },
-    {
-      "story_id": "story-096ef72e0727a346",
-      "title": "Dutch Research Reactor to Test Materials for Kairos Power and Fuel for NANO Nuclear",
-      "representative_url": "https://world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
-      "first_published_at": "2026-12-11T10:49:55.304338+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "fuel",
-      "score": 3.6
-    },
-    {
-      "story_id": "story-53ce5a252bb85729",
-      "title": "TerraPower’s Novel Reactor Is a Big Test for the Nuclear Revival",
-      "representative_url": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
-      "first_published_at": "2026-12-11T10:49:55.304338+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 3.6
-    },
-    {
       "story_id": "story-772a129c40538c5a",
       "title": "Marsh Targets Small Modular Reactors With $300 Million in Nuclear Property Insurance Capacity",
       "representative_url": "https://www.theinsurer.com/ti/news/exclusive-marsh-targets-small-modular-reactors-with-300-million-nuclear-property-2026-12-08/",
-      "first_published_at": "2026-12-11T10:49:55.304338+00:00",
+      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -146,7 +85,7 @@
       "story_id": "story-f6762812bdba8be0",
       "title": "Dow’s Texas Reactor Project Could Spur Other Industrial Energy Users to Consider Nuclear Power",
       "representative_url": "https://www.nucnet.org/news/success-of-x-energy-seadrift-project-could-spur-more-major-energy-users-to-consider-advanced-nuclear-12-2-2026",
-      "first_published_at": "2026-12-11T10:49:55.304338+00:00",
+      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -156,6 +95,66 @@
       "source_tier_rank": 3,
       "primary_section": "community",
       "score": 2.8
+    },
+    {
+      "story_id": "story-4ae2de557bf11819",
+      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
+      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
+      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "sources": [
+        "oklo"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "fuel",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-4eb0bc894c8c487d",
+      "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
+      "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
+      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "sources": [
+        "oklo"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "hot",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-e8d9b69bff65b6d5",
+      "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
+      "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
+      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "sources": [
+        "kairos"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "tech",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-683c02d9e8a3afb3",
+      "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
+      "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
+      "first_published_at": "2026-12-12T04:01:57.870796+00:00",
+      "sources": [
+        "kairos"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "safety",
+      "score": 2.7
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:49:55.304338+00:00",
+  "generated_at": "2026-12-12T04:01:57.870796+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -12,21 +12,6 @@
       "date": "2026-12-08",
       "title": "Are nuclear power plants too expensive to build?",
       "url": "https://climate.mit.edu/ask-mit/are-nuclear-power-plants-too-expensive-build"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "KHNP aims to cut SMR construction time with composite structure",
-      "url": "https://world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "France promotes three new small nuclear reactor projects",
-      "url": "https://deultimominuto.com/en/world/france-promotes-three-new-small-nuclear-reactor-projects-to-strengthen-its-energy-sector/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Twice-recycled fuel loaded into BN-800 fast neutron reactor",
-      "url": "https://www.world-nuclear-news.org/articles/twice-recycled-fuel-loaded-into-bn-800-fast-neutron-reactor"
     }
   ],
   "updates_today": [
@@ -37,7 +22,7 @@
     }
   ],
   "latest_date": "2026-12-10",
-  "count_7d": 5,
+  "count_7d": 2,
   "count_today": 1,
   "has_error": false,
   "error": null,
