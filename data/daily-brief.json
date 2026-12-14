@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-14T00:04:43.985019+00:00",
+  "generated_at": "2026-12-14T14:46:58.244952+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
     {
+      "story_id": "story-083cc0505c7f6b2a",
+      "title": "NRC Waives $8 Million in Review Fees for TerraPower’s Wyoming Reactor",
+      "representative_url": "https://cowboystatedaily.com/2026/12/10/feds-grant-terrapower-an-8-million-break-on-its-kemmerer-nuclear-project/",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 3.6
+    },
+    {
       "story_id": "story-4ae2de557bf11819",
       "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
       "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "oklo"
       ],
@@ -22,7 +37,7 @@
       "story_id": "story-4eb0bc894c8c487d",
       "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
       "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "oklo"
       ],
@@ -37,7 +52,7 @@
       "story_id": "story-e8d9b69bff65b6d5",
       "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
       "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "kairos"
       ],
@@ -52,7 +67,7 @@
       "story_id": "story-683c02d9e8a3afb3",
       "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
       "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "kairos"
       ],
@@ -67,7 +82,7 @@
       "story_id": "story-4cac66c6fef215a4",
       "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
       "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "kairos"
       ],
@@ -79,10 +94,25 @@
       "score": 2.7
     },
     {
+      "story_id": "story-fdf2bfdde7eb7bff",
+      "title": "NUCLEAR FISSIONARY",
+      "representative_url": "http://nuclearfissionary.com/",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.6,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "tech",
+      "score": 2.4
+    },
+    {
       "story_id": "story-ec275d024c79f1bd",
       "title": "中核集团人事密集调整！涉及江苏核电等！",
       "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17540",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "nuclear_net_cn"
       ],
@@ -97,7 +127,7 @@
       "story_id": "story-6dc9add4ab243f52",
       "title": "这家核电机组FCD！",
       "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17554",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
         "nuclear_net_cn"
       ],
@@ -109,49 +139,19 @@
       "score": 2.4
     },
     {
-      "story_id": "story-55960f840bfcc4d7",
-      "title": "Nuclearelectrica cuts ties with NuScale for Romanian reactor project",
-      "representative_url": "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/",
-      "first_published_at": "2026-12-11T20:03:45+00:00",
+      "story_id": "story-369874b2fe0231d5",
+      "title": "Taiwan’s Nuclear Reactors Offer Insurance, Not Independence",
+      "representative_url": "https://eastasiaforum.org/2026/12/11/taiwans-nuclear-reactors-offer-insurance-not-independence/",
+      "first_published_at": "2026-12-14T14:46:58.244952+00:00",
       "sources": [
-        "ans_newswire"
+        "nucleartownhall"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 1.05,
-      "source_tier": "nuclear_media",
-      "source_tier_rank": 1,
-      "primary_section": "hot",
-      "score": 2.1
-    },
-    {
-      "story_id": "story-8144db9fba2f39b2",
-      "title": "Oklo Receives U.S. Department of Energy Startup Authorization for Groves Reactor, Clearing Way …",
-      "representative_url": "https://oklo.com/newsroom/oklo-receives-u-s-department-of-energy-startup-authorization-for-groves-reactor-clearing-way-for",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.7,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "newbuild",
-      "score": 2.0999999999999996
-    },
-    {
-      "story_id": "story-cb90af737c185bc3",
-      "title": "Oklo to Advance Groves-2 Forge as Part of U.S. Department of Energy’s Nuclear Energy Launch Pad…",
-      "representative_url": "https://oklo.com/newsroom/oklo-to-advance-groves-2-forge-as-part-of-u-s-department-of-energys-nuclear-energy-launch-pad-se",
-      "first_published_at": "2026-12-14T00:04:43.985019+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.7,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "hot",
-      "score": 2.0999999999999996
+      "nuclear_score": 0.6,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.4
     }
   ]
 }
