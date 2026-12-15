@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-14T14:46:58.244952+00:00",
+  "generated_at": "2026-12-15T11:56:04.185172+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
+    {
+      "date": "2026-12-15",
+      "title": "Trump Media shareholders approve nuclear fusion merger",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases–and in Space",
+      "url": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4"
+    },
     {
       "date": "2026-12-10",
       "title": "Finland Looks to Stake a Claim in Small Modular Reactors",
@@ -16,13 +26,13 @@
   ],
   "updates_today": [
     {
-      "date": "2026-12-10",
-      "title": "Finland Looks to Stake a Claim in Small Modular Reactors",
-      "url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors"
+      "date": "2026-12-15",
+      "title": "Trump Media shareholders approve nuclear fusion merger",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
     }
   ],
-  "latest_date": "2026-12-10",
-  "count_7d": 2,
+  "latest_date": "2026-12-15",
+  "count_7d": 4,
   "count_today": 1,
   "has_error": false,
   "error": null,
