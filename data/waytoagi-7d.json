@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:56:04.185172+00:00",
+  "generated_at": "2026-12-16T05:51:00.229550+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -17,11 +17,6 @@
       "date": "2026-12-10",
       "title": "Finland Looks to Stake a Claim in Small Modular Reactors",
       "url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Are nuclear power plants too expensive to build?",
-      "url": "https://climate.mit.edu/ask-mit/are-nuclear-power-plants-too-expensive-build"
     }
   ],
   "updates_today": [
@@ -32,7 +27,7 @@
     }
   ],
   "latest_date": "2026-12-15",
-  "count_7d": 4,
+  "count_7d": 3,
   "count_today": 1,
   "has_error": false,
   "error": null,
