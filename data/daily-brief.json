@@ -1,60 +1,73 @@
 {
-  "generated_at": "2026-12-16T05:51:00.229550+00:00",
+  "generated_at": "2026-12-16T16:58:46.417399+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
     {
-      "story_id": "story-dd4200a41ac5f7b1",
-      "title": "Trump Media Shareholders Approve Merger With Cash-Strapped Nuclear Fusion Company",
+      "story_id": "story-ebcf18714201acdc",
+      "title": "Fusion Energy Group, Colorado Utility Join to Develop Commercial Nuclear Power Plant",
+      "representative_url": "https://www.powermag.com/fusion-energy-group-colorado-utility-join-to-develop-commercial-nuclear-power-plant/",
+      "first_published_at": "2026-12-16T12:00:27+00:00",
+      "sources": [
+        "powermag"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.8,
+      "source_tier": "general_media",
+      "source_tier_rank": 4,
+      "primary_section": "tech",
+      "score": 4.0
+    },
+    {
+      "story_id": "story-5b62b8694c6aa595",
+      "title": "Trump Media shareholders approve nuclear fusion merger",
       "representative_url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
       "first_published_at": "2026-12-15T05:42:48+00:00",
       "sources": [
-        "nucleartownhall",
         "hn_nuclear"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 1,
       "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
+      "source_tier": "community",
+      "source_tier_rank": 5,
       "primary_section": "tech",
-      "score": 5.036669492803464
+      "score": 3.5999999999999996
     },
     {
-      "story_id": "story-f49b0164b7e64211",
-      "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+      "story_id": "story-79f22634c9c128e8",
+      "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases–and in Space",
       "representative_url": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4",
       "first_published_at": "2026-12-14T18:01:32+00:00",
       "sources": [
-        "nucleartownhall",
         "hn_nuclear"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
+      "source_tier": "community",
+      "source_tier_rank": 5,
       "primary_section": "newbuild",
-      "score": 4.063553233343868
+      "score": 3.5999999999999996
     },
     {
-      "story_id": "story-083cc0505c7f6b2a",
-      "title": "NRC Waives $8 Million in Review Fees for TerraPower’s Wyoming Reactor",
-      "representative_url": "https://cowboystatedaily.com/2026/12/10/feds-grant-terrapower-an-8-million-break-on-its-kemmerer-nuclear-project/",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "story_id": "story-261eba18a41eeeab",
+      "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
+      "representative_url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
+      "first_published_at": "2026-12-16T13:02:33+00:00",
       "sources": [
-        "nucleartownhall"
+        "powermag"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 3.6
+      "nuclear_score": 0.65,
+      "source_tier": "general_media",
+      "source_tier_rank": 4,
+      "primary_section": "hot",
+      "score": 3.25
     },
     {
       "story_id": "story-4ae2de557bf11819",
       "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
       "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "first_published_at": "2026-12-16T16:58:46.417399+00:00",
       "sources": [
         "oklo"
       ],
@@ -69,7 +82,7 @@
       "story_id": "story-4eb0bc894c8c487d",
       "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
       "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "first_published_at": "2026-12-16T16:58:46.417399+00:00",
       "sources": [
         "oklo"
       ],
@@ -84,7 +97,7 @@
       "story_id": "story-e8d9b69bff65b6d5",
       "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
       "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "first_published_at": "2026-12-16T16:58:46.417399+00:00",
       "sources": [
         "kairos"
       ],
@@ -99,7 +112,7 @@
       "story_id": "story-683c02d9e8a3afb3",
       "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
       "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "first_published_at": "2026-12-16T16:58:46.417399+00:00",
       "sources": [
         "kairos"
       ],
@@ -114,7 +127,7 @@
       "story_id": "story-4cac66c6fef215a4",
       "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
       "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "first_published_at": "2026-12-16T16:58:46.417399+00:00",
       "sources": [
         "kairos"
       ],
@@ -126,25 +139,10 @@
       "score": 2.7
     },
     {
-      "story_id": "story-fdf2bfdde7eb7bff",
-      "title": "NUCLEAR FISSIONARY",
-      "representative_url": "http://nuclearfissionary.com/",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "tech",
-      "score": 2.4
-    },
-    {
       "story_id": "story-ec275d024c79f1bd",
       "title": "中核集团人事密集调整！涉及江苏核电等！",
       "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17540",
-      "first_published_at": "2026-12-16T05:51:00.229550+00:00",
+      "first_published_at": "2026-12-16T16:58:46.417399+00:00",
       "sources": [
         "nuclear_net_cn"
       ],
