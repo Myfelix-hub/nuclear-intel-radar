@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:26:54.215432+00:00",
+  "generated_at": "2026-12-17T16:52:25.791143+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -17,11 +17,6 @@
       "date": "2026-12-14",
       "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases–and in Space",
       "url": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Finland Looks to Stake a Claim in Small Modular Reactors",
-      "url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors"
     }
   ],
   "updates_today": [
@@ -32,7 +27,7 @@
     }
   ],
   "latest_date": "2026-12-17",
-  "count_7d": 4,
+  "count_7d": 3,
   "count_today": 1,
   "has_error": false,
   "error": null,
