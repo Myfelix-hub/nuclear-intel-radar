@@ -1,23 +1,8 @@
 {
-  "generated_at": "2026-12-18T13:15:03.457158+00:00",
+  "generated_at": "2026-12-18T18:19:24.241885+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
-    {
-      "story_id": "story-a239610be83154b9",
-      "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-P…",
-      "representative_url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
-      "first_published_at": "2026-12-17T20:26:52+00:00",
-      "sources": [
-        "powermag"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.95,
-      "source_tier": "general_media",
-      "source_tier_rank": 4,
-      "primary_section": "newbuild",
-      "score": 4.75
-    },
     {
       "story_id": "story-1afae1cd04de7da1",
       "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power…",
@@ -34,124 +19,141 @@
       "score": 4.5
     },
     {
-      "story_id": "story-4ae2de557bf11819",
-      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
-      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
+      "story_id": "story-a9c5c0e978d409ec",
+      "title": "Trump Media Shareholders Approve Merger With Cash-Strapped Nuclear Fusion Company",
+      "representative_url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
       "sources": [
-        "oklo"
+        "nucleartownhall"
+      ],
+      "duplicate_count": 2,
+      "nuclear_score": 0.6,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "tech",
+      "score": 4.063553233343868
+    },
+    {
+      "story_id": "story-6d65971953a07250",
+      "title": "NRC Reports Tritium Release at SHINE’s Wisconsin Facility",
+      "representative_url": "https://www.ans.org/news/2026-12-16/article-8669/nrc-publishes-report-on-tritium-release-at-shine-facility/",
+      "first_published_at": "2026-12-16T19:15:13+00:00",
+      "sources": [
+        "nucleartownhall",
+        "ans_newswire"
+      ],
+      "duplicate_count": 2,
+      "nuclear_score": 0.6,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 4.063553233343868
+    },
+    {
+      "story_id": "story-2de79bc503ea3e35",
+      "title": "DOE Celebrates Radiant Microreactor Achieving Criticality",
+      "representative_url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+      "first_published_at": "2026-12-16T17:29:11+00:00",
+      "sources": [
+        "nucleartownhall",
+        "doe_ne"
+      ],
+      "duplicate_count": 2,
+      "nuclear_score": 0.6,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 4.063553233343868
+    },
+    {
+      "story_id": "story-3157b8f0de689bf7",
+      "title": "Plug-In-Ready Nuclear Microreactor Reaches Criticality at Idaho National Laboratory",
+      "representative_url": "https://interestingengineering.com/energy/radiant-kaleidos-microreactor-first-criticality",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
+      "sources": [
+        "nucleartownhall"
       ],
       "duplicate_count": 1,
       "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 3.6
+    },
+    {
+      "story_id": "story-3b5331bbcb33680c",
+      "title": "Standard Nuclear Supplies TRISO Fuel for Radiant’s Kaleidos Microreactor",
+      "representative_url": "https://ir.standardnuclear.com/news-events/press-releases/detail/108/standard-nuclear-fuels-radiants-kaleidos-microreactor-to-criticality",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
       "primary_section": "fuel",
-      "score": 2.7
+      "score": 3.6
     },
     {
-      "story_id": "story-4eb0bc894c8c487d",
-      "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
-      "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
+      "story_id": "story-d36e92b487b3f217",
+      "title": "Newcleo Begins Melting Lead Coolant at Its Non-Nuclear Reactor Demonstrator in Italy",
+      "representative_url": "https://world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
       "sources": [
-        "oklo"
+        "nucleartownhall"
       ],
       "duplicate_count": 1,
       "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "hot",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-e8d9b69bff65b6d5",
-      "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
-      "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "tech",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-683c02d9e8a3afb3",
-      "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
-      "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "safety",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-4cac66c6fef215a4",
-      "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
-      "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "safety",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-431998e9e4ccdbc9",
-      "title": "Merz says Germany aims to build first fusion power plant",
-      "representative_url": "https://www.tribuneindia.com/news/usa-news/merz-says-germany-aims-to-build-worlds-first-fusion-power-plant-says-nuclear-exit-cannot-be-reversed/",
-      "first_published_at": "2026-12-17T00:04:56+00:00",
-      "sources": [
-        "hn_nuclear"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.4,
-      "source_tier": "community",
-      "source_tier_rank": 5,
-      "primary_section": "tech",
-      "score": 2.4000000000000004
-    },
-    {
-      "story_id": "story-ec275d024c79f1bd",
-      "title": "中核集团人事密集调整！涉及江苏核电等！",
-      "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17540",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
-      "sources": [
-        "nuclear_net_cn"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
       "source_tier": "aggregator",
       "source_tier_rank": 3,
-      "primary_section": "china",
-      "score": 2.4
+      "primary_section": "safety",
+      "score": 3.6
     },
     {
-      "story_id": "story-6dc9add4ab243f52",
-      "title": "这家核电机组FCD！",
-      "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17554",
-      "first_published_at": "2026-12-18T13:15:03.457158+00:00",
+      "story_id": "story-4bc08ee971fcdf7a",
+      "title": "Can Small Modular Reactors Overcome Setbacks and Revive Nuclear Power?",
+      "representative_url": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
       "sources": [
-        "nuclear_net_cn"
+        "nucleartownhall"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 0.6,
+      "nuclear_score": 0.9,
       "source_tier": "aggregator",
       "source_tier_rank": 3,
-      "primary_section": "newbuild",
-      "score": 2.4
+      "primary_section": "tech",
+      "score": 3.6
+    },
+    {
+      "story_id": "story-712b4f73931cd462",
+      "title": "Global Laser Enrichment Clears Land for Uranium Plant Near Paducah, Kentucky",
+      "representative_url": "https://www.energy.gov/em/articles/paducah-gains-momentum-reindustrialization-efforts",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "fuel",
+      "score": 3.6
+    },
+    {
+      "story_id": "story-f120b3fb1fe26c84",
+      "title": "Newcleo Completes Assembly of Non-Nuclear Prototype for Lead-Cooled Fast Reactor in Italy",
+      "representative_url": "https://www.globenewswire.com/news-release/2026/12/16/3422532/0/en/newcleo-launches-world-s-most-powerful-advanced-reactor-demo-paving-the-way-for-commercialization.html",
+      "first_published_at": "2026-12-18T18:19:24.241885+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "tech",
+      "score": 3.6
     }
   ]
 }
