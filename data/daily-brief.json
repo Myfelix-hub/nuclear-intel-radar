@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-22T06:22:01.125706+00:00",
+  "generated_at": "2026-12-22T14:30:01.268172+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
     {
-      "story_id": "story-9cec974a3106a771",
-      "title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
-      "representative_url": "https://www.powermag.com/the-power-interview-newcleo-ceo-discusses-design-deployment-of-smrs/",
-      "first_published_at": "2026-12-21T22:15:47+00:00",
+      "story_id": "story-c44cc1297933e424",
+      "title": "EDF Awards €12 Billion Contract for Civil Works on Six EPR2 Nuclear Reactors",
+      "representative_url": "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026",
+      "first_published_at": "2026-12-22T09:57:31+00:00",
       "sources": [
-        "powermag"
+        "nucleartownhall",
+        "nucnet"
       ],
-      "duplicate_count": 1,
+      "duplicate_count": 2,
       "nuclear_score": 0.9,
-      "source_tier": "general_media",
-      "source_tier_rank": 4,
-      "primary_section": "tech",
-      "score": 4.5
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 6.095329850015804
     },
     {
       "story_id": "story-2cbbc51de978d1ae",
@@ -34,55 +35,10 @@
       "score": 3.75
     },
     {
-      "story_id": "story-3157b8f0de689bf7",
-      "title": "Plug-In-Ready Nuclear Microreactor Reaches Criticality at Idaho National Laboratory",
-      "representative_url": "https://interestingengineering.com/energy/radiant-kaleidos-microreactor-first-criticality",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 3.6
-    },
-    {
       "story_id": "story-3b5331bbcb33680c",
       "title": "Standard Nuclear Supplies TRISO Fuel for Radiant’s Kaleidos Microreactor",
       "representative_url": "https://ir.standardnuclear.com/news-events/press-releases/detail/108/standard-nuclear-fuels-radiants-kaleidos-microreactor-to-criticality",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "fuel",
-      "score": 3.6
-    },
-    {
-      "story_id": "story-d36e92b487b3f217",
-      "title": "Newcleo Begins Melting Lead Coolant at Its Non-Nuclear Reactor Demonstrator in Italy",
-      "representative_url": "https://world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "safety",
-      "score": 3.6
-    },
-    {
-      "story_id": "story-712b4f73931cd462",
-      "title": "Global Laser Enrichment Clears Land for Uranium Plant Near Paducah, Kentucky",
-      "representative_url": "https://www.energy.gov/em/articles/paducah-gains-momentum-reindustrialization-efforts",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -97,7 +53,7 @@
       "story_id": "story-b3eff70bb95ba0a6",
       "title": "X-energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
       "representative_url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -112,7 +68,7 @@
       "story_id": "story-e6ed8878056938cd",
       "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2",
       "representative_url": "https://www.kairospower.com/updates/kairos-power-and-omterra-sign-binding-agreement-for-hermes-2-steam-turbine-generator-package",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
       "sources": [
         "nucleartownhall",
         "kairos"
@@ -144,7 +100,7 @@
       "story_id": "story-4ae2de557bf11819",
       "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
       "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-22T06:22:01.125706+00:00",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
       "sources": [
         "oklo"
       ],
@@ -153,6 +109,51 @@
       "source_tier": "industry",
       "source_tier_rank": 2,
       "primary_section": "fuel",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-4eb0bc894c8c487d",
+      "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
+      "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
+      "sources": [
+        "oklo"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "hot",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-e8d9b69bff65b6d5",
+      "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
+      "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
+      "sources": [
+        "kairos"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "tech",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-683c02d9e8a3afb3",
+      "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
+      "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
+      "first_published_at": "2026-12-22T14:30:01.268172+00:00",
+      "sources": [
+        "kairos"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "safety",
       "score": 2.7
     }
   ]
