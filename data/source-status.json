@@ -1,19 +1,10 @@
 {
   "sites": [
     {
-      "site_id": "neutronbytes",
-      "site_name": "Neutron Bytes",
+      "site_id": "powermag",
+      "site_name": "POWER Magazine",
       "ok": true,
-      "item_count": 5,
-      "duration_ms": 0,
-      "error": null,
-      "warning": null
-    },
-    {
-      "site_id": "arxiv_insdet",
-      "site_name": "arXiv ins-det",
-      "ok": true,
-      "item_count": 20,
+      "item_count": 10,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -37,17 +28,17 @@
       "warning": null
     },
     {
-      "site_id": "powermag",
-      "site_name": "POWER Magazine",
+      "site_id": "neutronbytes",
+      "site_name": "Neutron Bytes",
       "ok": true,
-      "item_count": 10,
+      "item_count": 5,
       "duration_ms": 0,
       "error": null,
       "warning": null
     },
     {
-      "site_id": "ans_newswire",
-      "site_name": "ANS Newswire",
+      "site_id": "arxiv_insdet",
+      "site_name": "arXiv ins-det",
       "ok": true,
       "item_count": 20,
       "duration_ms": 0,
@@ -57,6 +48,15 @@
     {
       "site_id": "iaea_news",
       "site_name": "IAEA News",
+      "ok": true,
+      "item_count": 20,
+      "duration_ms": 0,
+      "error": null,
+      "warning": null
+    },
+    {
+      "site_id": "ans_newswire",
+      "site_name": "ANS Newswire",
       "ok": true,
       "item_count": 20,
       "duration_ms": 0,
@@ -154,24 +154,6 @@
       "warning": null
     },
     {
-      "site_id": "iter_org",
-      "site_name": "ITER",
-      "ok": true,
-      "item_count": 2,
-      "duration_ms": 0,
-      "error": null,
-      "warning": null
-    },
-    {
-      "site_id": "wnn",
-      "site_name": "World Nuclear News",
-      "ok": true,
-      "item_count": 20,
-      "duration_ms": 0,
-      "error": null,
-      "warning": null
-    },
-    {
       "site_id": "edf_nuclear",
       "site_name": "EDF",
       "ok": true,
@@ -181,10 +163,28 @@
       "warning": null
     },
     {
+      "site_id": "iter_org",
+      "site_name": "ITER",
+      "ok": true,
+      "item_count": 2,
+      "duration_ms": 0,
+      "error": null,
+      "warning": null
+    },
+    {
       "site_id": "nucnet",
       "site_name": "NucNet",
       "ok": true,
       "item_count": 11,
+      "duration_ms": 0,
+      "error": null,
+      "warning": null
+    },
+    {
+      "site_id": "wnn",
+      "site_name": "World Nuclear News",
+      "ok": true,
+      "item_count": 20,
       "duration_ms": 0,
       "error": null,
       "warning": null
@@ -256,10 +256,10 @@
       "site_id": "oecd_nea",
       "site_name": "OECD-NEA",
       "ok": true,
-      "item_count": 0,
+      "item_count": 48,
       "duration_ms": 0,
       "error": null,
-      "warning": "fetched ok but 0 items (silent zero — all start_urls returned 200 HTML but no containers matched selector)"
+      "warning": null
     },
     {
       "site_id": "cgn_news",
@@ -293,7 +293,7 @@
       "site_name": "HN Nuclear",
       "ok": true,
       "item_count": 3,
-      "duration_ms": 4522,
+      "duration_ms": 3263,
       "error": null,
       "warning": null
     },
@@ -302,7 +302,7 @@
       "site_name": "Reddit Nuclear",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 4904,
+      "duration_ms": 5134,
       "error": "reddit_nuclear: both subreddits failed — r/nuclear: RuntimeError: HTTP 404 | r/nuclearpower: RetryError: HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/nuclear",
       "warning": null
     }
@@ -332,13 +332,13 @@
       "site_name": "Reddit Nuclear",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 4904,
+      "duration_ms": 5134,
       "error": "reddit_nuclear: both subreddits failed — r/nuclear: RuntimeError: HTTP 404 | r/nuclearpower: RetryError: HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/nuclear",
       "warning": null
     }
   ],
-  "fetched_raw_items": 398,
-  "items_before_topic_filter": 398,
+  "fetched_raw_items": 446,
+  "items_before_topic_filter": 446,
   "rss_opml": {},
   "agentmail": {},
   "x_api": {},
