@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:44:38.282795+00:00",
+  "generated_at": "2026-12-23T15:39:19.608627+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
@@ -20,25 +20,55 @@
       "score": 6.095329850015804
     },
     {
-      "story_id": "story-3b5331bbcb33680c",
-      "title": "Standard Nuclear Supplies TRISO Fuel for Radiant’s Kaleidos Microreactor",
-      "representative_url": "https://ir.standardnuclear.com/news-events/press-releases/detail/108/standard-nuclear-fuels-radiants-kaleidos-microreactor-to-criticality",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
+      "story_id": "story-41cda53c2abf6264",
+      "title": "BWXT Bets Big on Advanced Nuclear Reactors With Nearly Fourfold TRISO Fuel Expansion",
+      "representative_url": "https://interestingengineering.com/energy/bwxt-bets-big-on-advanced-nuclear-reactors",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
       "sources": [
         "nucleartownhall"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 0.9,
+      "nuclear_score": 1.2,
       "source_tier": "aggregator",
       "source_tier_rank": 3,
       "primary_section": "fuel",
-      "score": 3.6
+      "score": 4.8
+    },
+    {
+      "story_id": "story-81328e002e721eef",
+      "title": "Future U.S. Lead-Cooled Nuclear Reactors Could Run on Recycled Uranium and Plutonium",
+      "representative_url": "https://interestingengineering.com/energy/lead-cooled-nuclear-reactors-waste",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 1.2,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "fuel",
+      "score": 4.8
+    },
+    {
+      "story_id": "story-fd9cb244b36e352c",
+      "title": "This Power Plant Is Bigger Than Three Nuclear Reactors. Texas Says It’s ‘Portable’",
+      "representative_url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.8
     },
     {
       "story_id": "story-b3eff70bb95ba0a6",
       "title": "X-energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
       "representative_url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -53,7 +83,7 @@
       "story_id": "story-e6ed8878056938cd",
       "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2",
       "representative_url": "https://www.kairospower.com/updates/kairos-power-and-omterra-sign-binding-agreement-for-hermes-2-steam-turbine-generator-package",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
       "sources": [
         "nucleartownhall",
         "kairos"
@@ -66,10 +96,26 @@
       "score": 2.7090354888959127
     },
     {
+      "story_id": "story-8f80c570c3fdddb0",
+      "title": "X-energy Studies Up to 12 Reactors in Pennsylvania and 24 More in the Western U.S.",
+      "representative_url": "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/",
+      "first_published_at": "2026-12-21T21:24:37+00:00",
+      "sources": [
+        "nucleartownhall",
+        "ans_newswire"
+      ],
+      "duplicate_count": 2,
+      "nuclear_score": 0.4,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.7090354888959127
+    },
+    {
       "story_id": "story-4ae2de557bf11819",
       "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
       "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
       "sources": [
         "oklo"
       ],
@@ -84,7 +130,7 @@
       "story_id": "story-4eb0bc894c8c487d",
       "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
       "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
       "sources": [
         "oklo"
       ],
@@ -99,7 +145,7 @@
       "story_id": "story-e8d9b69bff65b6d5",
       "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
       "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
+      "first_published_at": "2026-12-23T15:39:19.608627+00:00",
       "sources": [
         "kairos"
       ],
@@ -109,51 +155,6 @@
       "source_tier_rank": 2,
       "primary_section": "tech",
       "score": 2.7
-    },
-    {
-      "story_id": "story-683c02d9e8a3afb3",
-      "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
-      "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "safety",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-4cac66c6fef215a4",
-      "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
-      "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "safety",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-fdf2bfdde7eb7bff",
-      "title": "NUCLEAR FISSIONARY",
-      "representative_url": "http://nuclearfissionary.com/",
-      "first_published_at": "2026-12-23T07:44:38.282795+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "tech",
-      "score": 2.4
     }
   ]
 }
