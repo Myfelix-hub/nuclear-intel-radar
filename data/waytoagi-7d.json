@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:10:49.703782+00:00",
+  "generated_at": "2026-12-24T01:45:03.819853+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -22,11 +22,6 @@
       "date": "2026-12-18",
       "title": "Nuclear fusion record as Chinese company sustains superhot plasma for 5.5 hours",
       "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Merz says Germany aims to build first fusion power plant",
-      "url": "https://www.tribuneindia.com/news/usa-news/merz-says-germany-aims-to-build-worlds-first-fusion-power-plant-says-nuclear-exit-cannot-be-reversed/"
     }
   ],
   "updates_today": [
@@ -42,7 +37,7 @@
     }
   ],
   "latest_date": "2026-12-23",
-  "count_7d": 5,
+  "count_7d": 4,
   "count_today": 2,
   "has_error": false,
   "error": null,
