@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:36:52.290770+00:00",
+  "generated_at": "2026-12-24T16:16:47.813708+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
@@ -38,7 +38,7 @@
       "story_id": "story-41cda53c2abf6264",
       "title": "BWXT Bets Big on Advanced Nuclear Reactors With Nearly Fourfold TRISO Fuel Expansion",
       "representative_url": "https://interestingengineering.com/energy/bwxt-bets-big-on-advanced-nuclear-reactors",
-      "first_published_at": "2026-12-24T08:36:52.290770+00:00",
+      "first_published_at": "2026-12-24T16:16:47.813708+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -53,7 +53,7 @@
       "story_id": "story-81328e002e721eef",
       "title": "Future U.S. Lead-Cooled Nuclear Reactors Could Run on Recycled Uranium and Plutonium",
       "representative_url": "https://interestingengineering.com/energy/lead-cooled-nuclear-reactors-waste",
-      "first_published_at": "2026-12-24T08:36:52.290770+00:00",
+      "first_published_at": "2026-12-24T16:16:47.813708+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -96,27 +96,25 @@
       "score": 3.5999999999999996
     },
     {
-      "story_id": "story-3a0f91a092190183",
-      "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2",
-      "representative_url": "https://www.kairospower.com/updates/kairos-power-and-omterra-sign-binding-agreement-for-hermes-2-steam-turbine-generator-package",
-      "first_published_at": "2026-12-23T17:17:39+00:00",
+      "story_id": "story-008c9f527f519d7c",
+      "title": "NANO Nuclear Energy Reports $563 Million as Reactor Development Advances",
+      "representative_url": "https://energiesmedia.com/nano-nuclear-energy-reactor-value/",
+      "first_published_at": "2026-12-24T16:16:47.813708+00:00",
       "sources": [
-        "nucleartownhall",
-        "kairos",
-        "powermag"
+        "nucleartownhall"
       ],
-      "duplicate_count": 3,
-      "nuclear_score": 0.4,
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
       "source_tier": "aggregator",
       "source_tier_rank": 3,
       "primary_section": "community",
-      "score": 3.3577796618689764
+      "score": 2.8
     },
     {
       "story_id": "story-b3eff70bb95ba0a6",
       "title": "X-energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
       "representative_url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "first_published_at": "2026-12-24T08:36:52.290770+00:00",
+      "first_published_at": "2026-12-24T16:16:47.813708+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -128,13 +126,27 @@
       "score": 2.8
     },
     {
-      "story_id": "story-8f80c570c3fdddb0",
-      "title": "X-energy Studies Up to 12 Reactors in Pennsylvania and 24 More in the Western U.S.",
-      "representative_url": "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/",
-      "first_published_at": "2026-12-21T21:24:37+00:00",
+      "story_id": "story-e72b0bad0b2f4f51",
+      "title": "RABBI YECHEZKEL MOSKOWITZ, REALCLEARENERGY: Amazon’s 12 Reactors and the Great Nuclear Misunder…",
+      "representative_url": "https://www.realclearenergy.org/nuclear-power/articles/amazons-12-reactors-and-the-great-nuclear-misunderstanding-2026-12-23",
+      "first_published_at": "2026-12-24T16:16:47.813708+00:00",
       "sources": [
-        "nucleartownhall",
-        "ans_newswire"
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-4218a86031de7fb5",
+      "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2 in Tennessee",
+      "representative_url": "https://world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
+      "first_published_at": "2026-12-24T16:16:47.813708+00:00",
+      "sources": [
+        "nucleartownhall"
       ],
       "duplicate_count": 2,
       "nuclear_score": 0.4,
@@ -142,21 +154,6 @@
       "source_tier_rank": 3,
       "primary_section": "community",
       "score": 2.7090354888959127
-    },
-    {
-      "story_id": "story-4ae2de557bf11819",
-      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
-      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2026-12-24T08:36:52.290770+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "fuel",
-      "score": 2.7
     }
   ]
 }
