@@ -1,24 +1,8 @@
 {
-  "generated_at": "2026-12-24T21:24:31.719014+00:00",
+  "generated_at": "2026-12-25T01:39:33.767501+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
-    {
-      "story_id": "story-c44cc1297933e424",
-      "title": "EDF Awards €12 Billion Contract for Civil Works on Six EPR2 Nuclear Reactors",
-      "representative_url": "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026",
-      "first_published_at": "2026-12-22T09:57:31+00:00",
-      "sources": [
-        "nucleartownhall",
-        "nucnet"
-      ],
-      "duplicate_count": 2,
-      "nuclear_score": 0.9,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 6.095329850015804
-    },
     {
       "story_id": "story-053e99753fd17b13",
       "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
@@ -35,50 +19,34 @@
       "score": 6.0
     },
     {
-      "story_id": "story-41cda53c2abf6264",
-      "title": "BWXT Bets Big on Advanced Nuclear Reactors With Nearly Fourfold TRISO Fuel Expansion",
-      "representative_url": "https://interestingengineering.com/energy/bwxt-bets-big-on-advanced-nuclear-reactors",
-      "first_published_at": "2026-12-24T21:24:31.719014+00:00",
+      "story_id": "story-d986ba4003a27d92",
+      "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+      "representative_url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant/",
+      "first_published_at": "2026-12-23T17:17:39+00:00",
       "sources": [
-        "nucleartownhall"
+        "powermag"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 1.2,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "fuel",
-      "score": 4.8
+      "nuclear_score": 0.85,
+      "source_tier": "general_media",
+      "source_tier_rank": 4,
+      "primary_section": "hot",
+      "score": 4.25
     },
     {
-      "story_id": "story-81328e002e721eef",
-      "title": "Future U.S. Lead-Cooled Nuclear Reactors Could Run on Recycled Uranium and Plutonium",
-      "representative_url": "https://interestingengineering.com/energy/lead-cooled-nuclear-reactors-waste",
-      "first_published_at": "2026-12-24T21:24:31.719014+00:00",
-      "sources": [
-        "nucleartownhall"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 1.2,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "fuel",
-      "score": 4.8
-    },
-    {
-      "story_id": "story-3c52652022394892",
-      "title": "This Power Plant Is Bigger Than Three Nuclear Reactors. Texas Says It’s ‘Portable’",
+      "story_id": "story-94a9d6ce50fde8d2",
+      "title": "This power plant is bigger than 3 nuclear reactors. Texas says it's 'portable'",
       "representative_url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662",
       "first_published_at": "2026-12-23T20:22:26+00:00",
       "sources": [
-        "nucleartownhall",
         "hn_nuclear"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "nuclear_score": 0.7,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
+      "source_tier": "community",
+      "source_tier_rank": 5,
       "primary_section": "community",
-      "score": 4.740812105567847
+      "score": 4.199999999999999
     },
     {
       "story_id": "story-a38f8cdbc168805d",
@@ -96,64 +64,94 @@
       "score": 3.5999999999999996
     },
     {
-      "story_id": "story-008c9f527f519d7c",
-      "title": "NANO Nuclear Energy Reports $563 Million as Reactor Development Advances",
-      "representative_url": "https://energiesmedia.com/nano-nuclear-energy-reactor-value/",
-      "first_published_at": "2026-12-24T21:24:31.719014+00:00",
+      "story_id": "story-4ae2de557bf11819",
+      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
+      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
+      "first_published_at": "2026-12-25T01:39:33.767501+00:00",
       "sources": [
-        "nucleartownhall"
+        "oklo"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 0.7,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 2.8
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "fuel",
+      "score": 2.7
     },
     {
-      "story_id": "story-b3eff70bb95ba0a6",
-      "title": "X-energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-      "representative_url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "first_published_at": "2026-12-24T21:24:31.719014+00:00",
+      "story_id": "story-4eb0bc894c8c487d",
+      "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
+      "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
+      "first_published_at": "2026-12-25T01:39:33.767501+00:00",
       "sources": [
-        "nucleartownhall"
+        "oklo"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 0.7,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "hot",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-e8d9b69bff65b6d5",
+      "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
+      "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
+      "first_published_at": "2026-12-25T01:39:33.767501+00:00",
+      "sources": [
+        "kairos"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
       "primary_section": "tech",
-      "score": 2.8
+      "score": 2.7
     },
     {
-      "story_id": "story-e72b0bad0b2f4f51",
-      "title": "RABBI YECHEZKEL MOSKOWITZ, REALCLEARENERGY: Amazon’s 12 Reactors and the Great Nuclear Misunder…",
-      "representative_url": "https://www.realclearenergy.org/nuclear-power/articles/amazons-12-reactors-and-the-great-nuclear-misunderstanding-2026-12-23",
-      "first_published_at": "2026-12-24T21:24:31.719014+00:00",
+      "story_id": "story-683c02d9e8a3afb3",
+      "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
+      "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
+      "first_published_at": "2026-12-25T01:39:33.767501+00:00",
       "sources": [
-        "nucleartownhall"
+        "kairos"
       ],
       "duplicate_count": 1,
-      "nuclear_score": 0.7,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 2.8
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "safety",
+      "score": 2.7
     },
     {
-      "story_id": "story-4218a86031de7fb5",
-      "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2 in Tennessee",
-      "representative_url": "https://world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
-      "first_published_at": "2026-12-24T21:24:31.719014+00:00",
+      "story_id": "story-4cac66c6fef215a4",
+      "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
+      "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
+      "first_published_at": "2026-12-25T01:39:33.767501+00:00",
       "sources": [
-        "nucleartownhall"
+        "kairos"
       ],
-      "duplicate_count": 2,
-      "nuclear_score": 0.4,
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "safety",
+      "score": 2.7
+    },
+    {
+      "story_id": "story-ec275d024c79f1bd",
+      "title": "中核集团人事密集调整！涉及江苏核电等！",
+      "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17540",
+      "first_published_at": "2026-12-25T01:39:33.767501+00:00",
+      "sources": [
+        "nuclear_net_cn"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.6,
       "source_tier": "aggregator",
       "source_tier_rank": 3,
-      "primary_section": "community",
-      "score": 2.7090354888959127
+      "primary_section": "china",
+      "score": 2.4
     }
   ]
 }
