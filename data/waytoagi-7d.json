@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:37:45.650823+00:00",
+  "generated_at": "2026-12-26T23:29:46.785633+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
   "updates_7d": [
@@ -12,11 +12,6 @@
       "date": "2026-12-23",
       "title": "Ask HN: Nuclear Fusion at Home",
       "url": "https://news.ycombinator.com/item?id=51026258"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Chinese tokamak fusion reactor sustains steady-state fusion plasma for 5.5 hours",
-      "url": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours"
     }
   ],
   "updates_today": [
@@ -32,7 +27,7 @@
     }
   ],
   "latest_date": "2026-12-23",
-  "count_7d": 3,
+  "count_7d": 2,
   "count_today": 2,
   "has_error": false,
   "error": null,
