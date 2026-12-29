@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:13:45.039399+00:00",
+  "generated_at": "2026-12-29T20:21:04.311602+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
@@ -7,7 +7,7 @@
       "story_id": "story-41cda53c2abf6264",
       "title": "BWXT Bets Big on Advanced Nuclear Reactors With Nearly Fourfold TRISO Fuel Expansion",
       "representative_url": "https://interestingengineering.com/energy/bwxt-bets-big-on-advanced-nuclear-reactors",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -22,7 +22,7 @@
       "story_id": "story-81328e002e721eef",
       "title": "Future U.S. Lead-Cooled Nuclear Reactors Could Run on Recycled Uranium and Plutonium",
       "representative_url": "https://interestingengineering.com/energy/lead-cooled-nuclear-reactors-waste",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -37,7 +37,7 @@
       "story_id": "story-008c9f527f519d7c",
       "title": "NANO Nuclear Energy Reports $563 Million as Reactor Development Advances",
       "representative_url": "https://energiesmedia.com/nano-nuclear-energy-reactor-value/",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -52,7 +52,7 @@
       "story_id": "story-fb51aa7ff8e1565e",
       "title": "Eagle Nuclear Energy Agrees to Acquire Noble Plains Uranium",
       "representative_url": "https://www.globenewswire.com/news-release/2026/12/28/3427671/0/en/eagle-nuclear-energy-enters-into-definitive-agreement-to-acquire-noble-plains-uranium.html",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -67,7 +67,7 @@
       "story_id": "story-afad2be8f6f6187d",
       "title": "NRC Accepts for Review Xcel Energy’s Bid to Run Prairie Island Reactors for 20 More Years",
       "representative_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26350.htm",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -82,7 +82,7 @@
       "story_id": "story-fd9cb244b36e352c",
       "title": "This Power Plant Is Bigger Than Three Nuclear Reactors. Texas Says It’s ‘Portable’",
       "representative_url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -97,7 +97,7 @@
       "story_id": "story-b3eff70bb95ba0a6",
       "title": "X-energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
       "representative_url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -112,7 +112,7 @@
       "story_id": "story-e72b0bad0b2f4f51",
       "title": "RABBI YECHEZKEL MOSKOWITZ, REALCLEARENERGY: Amazon’s 12 Reactors and the Great Nuclear Misunder…",
       "representative_url": "https://www.realclearenergy.org/nuclear-power/articles/amazons-12-reactors-and-the-great-nuclear-misunderstanding-2026-12-23",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -124,25 +124,10 @@
       "score": 2.8
     },
     {
-      "story_id": "story-c726f51292233dc1",
-      "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
-      "representative_url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/",
-      "first_published_at": "2026-12-28T17:17:57+00:00",
-      "sources": [
-        "powermag"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.55,
-      "source_tier": "general_media",
-      "source_tier_rank": 4,
-      "primary_section": "newbuild",
-      "score": 2.75
-    },
-    {
       "story_id": "story-4218a86031de7fb5",
       "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2 in Tennessee",
       "representative_url": "https://world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
-      "first_published_at": "2026-12-29T12:13:45.039399+00:00",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
       "sources": [
         "nucleartownhall"
       ],
@@ -152,6 +137,21 @@
       "source_tier_rank": 3,
       "primary_section": "community",
       "score": 2.7090354888959127
+    },
+    {
+      "story_id": "story-4ae2de557bf11819",
+      "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
+      "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
+      "first_published_at": "2026-12-29T20:21:04.311602+00:00",
+      "sources": [
+        "oklo"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "industry",
+      "source_tier_rank": 2,
+      "primary_section": "fuel",
+      "score": 2.7
     }
   ]
 }
