@@ -1,35 +1,13 @@
 {
-  "generated_at": "2026-12-30T16:54:45.817904+00:00",
+  "generated_at": "2026-12-30T22:42:54.028664+00:00",
   "root_url": "https://news.ycombinator.com/",
   "history_url": "https://www.reddit.com/r/nuclear/",
-  "updates_7d": [
-    {
-      "date": "2026-12-23",
-      "title": "This power plant is bigger than 3 nuclear reactors. Texas says it's 'portable'",
-      "url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Ask HN: Nuclear Fusion at Home",
-      "url": "https://news.ycombinator.com/item?id=51026258"
-    }
-  ],
-  "updates_today": [
-    {
-      "date": "2026-12-23",
-      "title": "This power plant is bigger than 3 nuclear reactors. Texas says it's 'portable'",
-      "url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Ask HN: Nuclear Fusion at Home",
-      "url": "https://news.ycombinator.com/item?id=51026258"
-    }
-  ],
-  "latest_date": "2026-12-23",
-  "count_7d": 2,
-  "count_today": 2,
+  "updates_7d": [],
+  "updates_today": [],
+  "latest_date": "",
+  "count_7d": 0,
+  "count_today": 0,
   "has_error": false,
   "error": null,
-  "warning": null
+  "warning": "本周暂无 HN / Reddit r/nuclear 更新"
 }
