@@ -1,28 +1,148 @@
 {
-  "generated_at": "2027-01-01T18:02:32.130376+00:00",
+  "generated_at": "2027-01-01T23:59:34.283847+00:00",
   "window_hours": 72,
   "total_items": 10,
   "items": [
     {
-      "story_id": "story-82e764b1ce9691a4",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "story_id": "story-ba9cd3a0a21d6e79",
+      "title": "Why Nuclear Startups Are Supersizing Their Small Modular Reactors",
       "representative_url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "first_published_at": "2026-12-30T00:40:48+00:00",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
       "sources": [
-        "hn_nuclear"
+        "nucleartownhall"
       ],
       "duplicate_count": 1,
       "nuclear_score": 0.9,
-      "source_tier": "community",
-      "source_tier_rank": 5,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
       "primary_section": "newbuild",
-      "score": 5.4
+      "score": 3.6
+    },
+    {
+      "story_id": "story-d3261ad8fb7d29f3",
+      "title": "Canada’s Nuclear Regulator Threatens Enforcement Action Over Radioactive Water at Point Lepreau",
+      "representative_url": "https://www.theglobeandmail.com/business/article-nuclear-regulator-radioactive-contamination-new-brunswick/",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.9,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "safety",
+      "score": 3.6
+    },
+    {
+      "story_id": "story-dba052de843d1f68",
+      "title": "What Eagle Nuclear Energy’s Proposed Purchase of Noble Plains Could Mean for Wyoming Uranium Mi…",
+      "representative_url": "https://cowboystatedaily.com/2026/12/30/nevada-company-betting-on-wyoming-uranium-comeback-with-converse-county-deal/",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "fuel",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-008c9f527f519d7c",
+      "title": "NANO Nuclear Energy Reports $563 Million as Reactor Development Advances",
+      "representative_url": "https://energiesmedia.com/nano-nuclear-energy-reactor-value/",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-fb51aa7ff8e1565e",
+      "title": "Eagle Nuclear Energy Agrees to Acquire Noble Plains Uranium",
+      "representative_url": "https://www.globenewswire.com/news-release/2026/12/28/3427671/0/en/eagle-nuclear-energy-enters-into-definitive-agreement-to-acquire-noble-plains-uranium.html",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "fuel",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-afad2be8f6f6187d",
+      "title": "NRC Accepts for Review Xcel Energy’s Bid to Run Prairie Island Reactors for 20 More Years",
+      "representative_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26350.htm",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-f5be183538a157dc",
+      "title": "Anfield Energy Bets on U.S. Uranium Revival as Global Competition for Nuclear Fuel Intensifies",
+      "representative_url": "https://www.mining.com/anfield-energy-bets-on-us-uranium-revival-as-global-competition-for-nuclear-fuel-intensifies/",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "fuel",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-fd9cb244b36e352c",
+      "title": "This Power Plant Is Bigger Than Three Nuclear Reactors. Texas Says It’s ‘Portable’",
+      "representative_url": "https://www.politico.com/news/2026/12/22/want-to-permit-a-power-plant-fast-in-texas-just-put-it-on-wheels-01225662",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 1,
+      "nuclear_score": 0.7,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.8
+    },
+    {
+      "story_id": "story-4218a86031de7fb5",
+      "title": "Kairos Power Reserves Omterra Turbine Manufacturing Capacity for Hermes 2 in Tennessee",
+      "representative_url": "https://world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
+      "sources": [
+        "nucleartownhall"
+      ],
+      "duplicate_count": 2,
+      "nuclear_score": 0.4,
+      "source_tier": "aggregator",
+      "source_tier_rank": 3,
+      "primary_section": "community",
+      "score": 2.7090354888959127
     },
     {
       "story_id": "story-4ae2de557bf11819",
       "title": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries",
       "representative_url": "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
+      "first_published_at": "2027-01-01T23:59:34.283847+00:00",
       "sources": [
         "oklo"
       ],
@@ -32,126 +152,6 @@
       "source_tier_rank": 2,
       "primary_section": "fuel",
       "score": 2.7
-    },
-    {
-      "story_id": "story-4eb0bc894c8c487d",
-      "title": "Oklo's Groves Reactor Achieves First Criticality in Under a Year",
-      "representative_url": "https://oklo.com/newsroom/oklos-groves-reactor-achieves-first-criticality-in-under-a-year",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "hot",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-e8d9b69bff65b6d5",
-      "title": "How Kairos Power is Putting “Modular” into its Small Modular Reactors",
-      "representative_url": "https://www.kairospower.com/updates/how-kairos-power-is-putting-modular-into-its-small-modular-reactors",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "tech",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-683c02d9e8a3afb3",
-      "title": "Producing a 1960s Molten Salt Coolant for 21st Century Reactors",
-      "representative_url": "https://www.kairospower.com/updates/producing-a-1960s-molten-salt-coolant-for-21st-century-reactors",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "safety",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-4cac66c6fef215a4",
-      "title": "What is Flibe? Five Fast Facts About Kairos Power's Molten Salt Coolant",
-      "representative_url": "https://www.kairospower.com/updates/what-is-flibe-five-fast-facts-about-kairos-powers-molten-salt-coolant",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "kairos"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.9,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "safety",
-      "score": 2.7
-    },
-    {
-      "story_id": "story-ec275d024c79f1bd",
-      "title": "中核集团人事密集调整！涉及江苏核电等！",
-      "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17540",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "nuclear_net_cn"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "china",
-      "score": 2.4
-    },
-    {
-      "story_id": "story-6dc9add4ab243f52",
-      "title": "这家核电机组FCD！",
-      "representative_url": "http://www.nuclear.net.cn/portal.php?mod=view&aid=17554",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "nuclear_net_cn"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
-      "source_tier": "aggregator",
-      "source_tier_rank": 3,
-      "primary_section": "newbuild",
-      "score": 2.4
-    },
-    {
-      "story_id": "story-cb90af737c185bc3",
-      "title": "Oklo to Advance Groves-2 Forge as Part of U.S. Department of Energy’s Nuclear Energy Launch Pad…",
-      "representative_url": "https://oklo.com/newsroom/oklo-to-advance-groves-2-forge-as-part-of-u-s-department-of-energys-nuclear-energy-launch-pad-se",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.7,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "hot",
-      "score": 2.0999999999999996
-    },
-    {
-      "story_id": "story-07e060136c2f1a98",
-      "title": "Oklo, Deep Isolation, Occlusion, and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklah…",
-      "representative_url": "https://oklo.com/newsroom/oklo-deep-isolation-occlusion-and-zeeco-showcase-novel-spent-fuel-disposal-approach-in-oklahoma",
-      "first_published_at": "2027-01-01T18:02:32.130376+00:00",
-      "sources": [
-        "oklo"
-      ],
-      "duplicate_count": 1,
-      "nuclear_score": 0.6,
-      "source_tier": "industry",
-      "source_tier_rank": 2,
-      "primary_section": "fuel",
-      "score": 1.7999999999999998
     }
   ]
 }
